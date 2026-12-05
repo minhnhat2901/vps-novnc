@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://operates-imagination-made-possess.trycloudflare.com/vnc.html
+URL       : https://minneapolis-recorder-ethics-participating.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-05 02:24:23
+Created   : 2026-12-05 14:21:02
 =======================================================
